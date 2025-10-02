@@ -1,0 +1,98 @@
+.white-rectangle {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 120px;
+    height: 670px;
+}
+
+/* Logo e slogan */
+.rectangle-header-logo, .rectangle-header-slogan {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-bottom: 2rem;
+}
+
+.rectangle-logo { width: 200px; }
+.rectangle-slogan { width: 310px; }
+.rectangle-logo, .rectangle-slogan { height: auto; }
+
+/* Formulário */
+.form-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 80px;
+    width: 100%;
+    padding: 0 20px;
+}
+
+.form-container form {
+    width: 100%;
+    max-width: 383px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-container .form-floating-login.mb-1 {
+    margin: 0 !important;
+    padding-bottom: 10px !important;
+    width: 100%;
+}
+
+.form-container .form-floating-login .form-control {
+    width: 100% !important;
+    height: 45px !important;
+    font-size: 14px;
+    background-color: #DFDFDF;
+    border-radius: 10px;
+    padding: 0.25rem 0.5rem;
+    border: 1px solid #ccc;
+    color: #000;
+}
+
+.form-floating-login .form-control::placeholder {
+    text-align: center;
+    color: #888;
+}
+
+.form-container .form-floating-login label { display: none; }
+
+/* Botão e link */
+.button_wide {
+    width: 138px;
+    height: 39px;
+    border-radius: 5px;
+    background-color: #000;
+    color: #fff;
+    font-size: 14px;
+    border: none;
+    cursor: pointer;
+    margin-top: 40px;
+}
+
+.button-container {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.change-password-link {
+    display: block;
+    text-align: center;
+    font: 500 14px 'Inter', sans-serif;
+    color: #000;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.change-password-link:hover { color: #999; }
+
+/* Responsivo */
+@media (max-width: 420px) {
+    .form-container { padding: 0 15px; }
+}
+
+@media (max-width: 320px) {
+    .form-container { padding: 0 10px; }
+}
